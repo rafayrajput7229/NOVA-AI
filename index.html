@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova AI | The Future of AI Starts Here</title>
+    <meta name="description" content="Nova AI - Premium AI Automation and Web Development Services.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-black">
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="#" class="logo">Nova<span>AI</span></a>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="auth.html" class="btn btn-primary magnetic" id="headerBtn">Get Started</a>
+            <div id="userProfile" style="display: none; align-items: center; gap: 1rem; cursor: pointer;">
+                <img id="headerAvatar" src="https://i.pravatar.cc/100?u=nova" style="width: 40px; height: 40px; border-radius: 50%; border: 2px solid var(--neon-cyan); padding: 2px;">
+                <span id="headerName" style="font-weight: 600; color: white;">User</span>
+            </div>
+            <div class="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero section">
+            <div class="hero-bg">
+                <div class="glow-sphere sphere-1"></div>
+                <div class="glow-sphere sphere-2"></div>
+            </div>
+            <div class="container hero-content">
+                <h1 class="hero-title">
+                    The Future of <span class="gradient-text">AI</span> <br> Starts Here.
+                </h1>
+                <p class="hero-subtitle">Elevate your digital presence with cutting-edge AI automation and futuristic design solutions.</p>
+                <div class="hero-btns">
+                    <a href="auth.html" class="btn btn-primary btn-lg magnetic">Explore Solutions</a>
+                    <button class="btn btn-outline btn-lg magnetic">Watch Demo</button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-card glass">
+                        <h3 class="stat-number" data-target="99">0</h3>
+                        <p class="stat-label">Efficiency Increase</p>
+                    </div>
+                    <div class="stat-card glass">
+                        <h3 class="stat-number" data-target="500">0</h3>
+                        <p class="stat-label">Projects Completed</p>
+                    </div>
+                    <div class="stat-card glass">
+                        <h3 class="stat-number" data-target="24">0</h3>
+                        <p class="stat-label">Support Available</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Our Premium Services</h2>
+                    <p class="section-subtitle">We provide end-to-end solutions for the modern digital era.</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card glass">
+                        <div class="service-icon"><i class="fas fa-robot"></i></div>
+                        <h3>AI Automation</h3>
+                        <p>Streamline your workflows with intelligent AI-driven automation systems.</p>
+                        <div class="glow"></div>
+                    </div>
+                    <div class="service-card glass">
+                        <div class="service-icon"><i class="fas fa-code"></i></div>
+                        <h3>Web Development</h3>
+                        <p>Award-winning websites built with the latest high-performance tech stacks.</p>
+                        <div class="glow"></div>
+                    </div>
+                    <div class="service-card glass">
+                        <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
+                        <h3>UI/UX Design</h3>
+                        <p>Immersive digital experiences that prioritize user engagement and aesthetics.</p>
+                        <div class="glow"></div>
+                    </div>
+                    <div class="service-card glass">
+                        <div class="service-icon"><i class="fas fa-bullhorn"></i></div>
+                        <h3>Branding</h3>
+                        <p>Future-proof brand identities that resonate with your global audience.</p>
+                        <div class="glow"></div>
+                    </div>
+                    <div class="service-card glass">
+                        <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+                        <h3>Mobile Apps</h3>
+                        <p>Next-gen mobile applications for iOS and Android with seamless performance.</p>
+                        <div class="glow"></div>
+                    </div>
+                    <div class="service-card glass">
+                        <div class="service-icon"><i class="fas fa-brain"></i></div>
+                        <h3>Machine Learning</h3>
+                        <p>Deep learning models tailored to solve your most complex business challenges.</p>
+                        <div class="glow"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section (Bento Grid) -->
+        <section id="features" class="features section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Why Choose Nova AI?</h2>
+                </div>
+                <div class="bento-grid">
+                    <div class="bento-item glass item-large">
+                        <div class="bento-content">
+                            <h3>Quantum Speed</h3>
+                            <p>Our algorithms are optimized for lightning-fast execution and real-time processing.</p>
+                        </div>
+                        <div class="bento-animation"></div>
+                    </div>
+                    <div class="bento-item glass item-small">
+                        <h3>Secure by Design</h3>
+                        <p>Military-grade encryption for all your data.</p>
+                    </div>
+                    <div class="bento-item glass item-small">
+                        <h3>Global Scale</h3>
+                        <p>Infrastructure that grows with you.</p>
+                    </div>
+                    <div class="bento-item glass item-medium">
+                        <h3>Advanced Analytics</h3>
+                        <p>Get insights that matter with our predictive modeling tools.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">What Experts Say</h2>
+                </div>
+                <div class="testimonials-slider">
+                    <!-- Cards will be enhanced by JS -->
+                    <div class="testimonial-card glass">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p>"Nova AI transformed our business logic. Their attention to detail is unmatched in the industry."</p>
+                        <div class="user">
+                            <img src="https://i.pravatar.cc/150?u=1" alt="User">
+                            <div>
+                                <h4>Alex Rivera</h4>
+                                <span>CTO at TechFlow</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Add more as needed -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="pricing section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Simple, Transparent Pricing</h2>
+                    <div class="pricing-toggle">
+                        <span>Monthly</span>
+                        <div class="toggle-btn" id="pricingToggle">
+                            <div class="toggle-circle"></div>
+                        </div>
+                        <span>Yearly</span>
+                    </div>
+                </div>
+                <div class="pricing-grid">
+                    <div class="pricing-card glass">
+                        <h3>Starter</h3>
+                        <div class="price">$<span>29</span>/mo</div>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Basic AI Features</li>
+                            <li><i class="fas fa-check"></i> 5 Projects</li>
+                            <li><i class="fas fa-check"></i> Community Support</li>
+                        </ul>
+                        <a href="auth.html" class="btn btn-outline full-width">Get Started</a>
+                    </div>
+                    <div class="pricing-card glass featured">
+                        <div class="badge">Most Popular</div>
+                        <h3>Pro</h3>
+                        <div class="price">$<span>99</span>/mo</div>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Advanced AI Models</li>
+                            <li><i class="fas fa-check"></i> Unlimited Projects</li>
+                            <li><i class="fas fa-check"></i> 24/7 Priority Support</li>
+                            <li><i class="fas fa-check"></i> Custom Integrations</li>
+                        </ul>
+                        <a href="auth.html" class="btn btn-primary full-width">Go Pro</a>
+                    </div>
+                    <div class="pricing-card glass">
+                        <h3>Enterprise</h3>
+                        <div class="price">Custom</div>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Dedicated Account Manager</li>
+                            <li><i class="fas fa-check"></i> Custom Training</li>
+                            <li><i class="fas fa-check"></i> SLA Guarantee</li>
+                        </ul>
+                        <button class="btn btn-outline full-width">Contact Sales</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                </div>
+                <div class="faq-list">
+                    <div class="faq-item glass">
+                        <div class="faq-question">
+                            <h3>How does Nova AI integration work?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Integration is seamless. We provide a comprehensive API and SDKs for all major platforms to get you up and running in minutes.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item glass">
+                        <div class="faq-question">
+                            <h3>Is my data secure?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Absolutely. We use end-to-end encryption and comply with all international data protection regulations including GDPR.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <div class="contact-wrapper glass">
+                    <div class="contact-info">
+                        <h2 class="section-title">Let's Build the Future Together</h2>
+                        <p>Have a project in mind? Reach out and our team will get back to you within 24 hours.</p>
+                        <div class="info-items">
+                            <div class="info-item">
+                                <i class="fas fa-envelope"></i>
+                                <span>hello@nova-ai.com</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Silicon Valley, CA</span>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" required placeholder=" ">
+                            <label for="name">Full Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" required placeholder=" ">
+                            <label for="email">Email Address</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" required placeholder=" "></textarea>
+                            <label for="message">Your Message</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary full-width magnetic">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <a href="#" class="logo">Nova<span>AI</span></a>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-newsletter glass">
+                <h3>Subscribe to our newsletter</h3>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Nova AI. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>

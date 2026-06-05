@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova AI | Sign In & Sign Up</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .auth-page {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            padding: 2rem;
+        }
+
+        .auth-container {
+            width: 100%;
+            max-width: 450px;
+            padding: 3rem;
+            position: relative;
+            z-index: 10;
+        }
+
+        .auth-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .auth-header h2 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .auth-header p {
+            color: var(--text-dim);
+        }
+
+        .auth-tabs {
+            display: flex;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 5px;
+            border-radius: 50px;
+            margin-bottom: 3rem;
+            border: 1px solid var(--glass-border);
+        }
+
+        .auth-tab {
+            flex: 1;
+            padding: 0.8rem;
+            text-align: center;
+            cursor: pointer;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: var(--transition);
+            color: var(--text-dim);
+        }
+
+        .auth-tab.active {
+            background: var(--neon-cyan);
+            color: var(--bg-black);
+        }
+
+        .auth-form {
+            display: none;
+        }
+
+        .auth-form.active {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .social-auth {
+            margin-top: 2rem;
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+        }
+
+        .social-btn {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--card-bg);
+            border: 1px solid var(--glass-border);
+            color: white;
+            font-size: 1.2rem;
+            transition: var(--transition);
+        }
+
+        .social-btn:hover {
+            border-color: var(--neon-cyan);
+            color: var(--neon-cyan);
+            transform: translateY(-3px);
+        }
+
+        .back-home {
+            position: absolute;
+            top: 2rem;
+            left: 2rem;
+            color: var(--text-dim);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: var(--transition);
+        }
+
+        .back-home:hover {
+            color: var(--neon-cyan);
+        }
+    </style>
+</head>
+<body class="bg-black">
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <a href="index.html" class="back-home">
+        <i class="fas fa-arrow-left"></i> Back to Home
+    </a>
+
+    <div class="auth-page">
+        <div class="hero-bg">
+            <div class="glow-sphere sphere-1"></div>
+            <div class="glow-sphere sphere-2"></div>
+        </div>
+
+        <div class="auth-container glass">
+            <div class="auth-header">
+                <a href="index.html" class="logo" style="display: block; margin-bottom: 1rem;">Nova<span>AI</span></a>
+                <h2 id="authTitle">Welcome Back</h2>
+                <p id="authSubtitle">Please enter your details to sign in.</p>
+            </div>
+
+            <div class="auth-tabs">
+                <div class="auth-tab active" data-tab="signin">Sign In</div>
+                <div class="auth-tab" data-tab="signup">Sign Up</div>
+            </div>
+
+            <!-- Sign In Form -->
+            <form id="signinForm" class="auth-form active">
+                <div class="form-group">
+                    <input type="email" required placeholder=" ">
+                    <label>Email Address</label>
+                </div>
+                <div class="form-group">
+                    <input type="password" required placeholder=" ">
+                    <label>Password</label>
+                </div>
+                <div style="display: flex; justify-content: space-between; margin-bottom: 2rem; font-size: 0.9rem;">
+                    <label style="display: flex; align-items: center; gap: 0.5rem; color: var(--text-dim); cursor: pointer;">
+                        <input type="checkbox" style="accent-color: var(--neon-cyan);"> Remember me
+                    </label>
+                    <a href="#" style="color: var(--neon-cyan); text-decoration: none;">Forgot Password?</a>
+                </div>
+                <button type="submit" class="btn btn-primary full-width">Sign In</button>
+            </form>
+
+            <!-- Sign Up Form -->
+            <form id="signupForm" class="auth-form">
+                <div class="form-group">
+                    <input type="text" required placeholder=" ">
+                    <label>Full Name</label>
+                </div>
+                <div class="form-group">
+                    <input type="email" required placeholder=" ">
+                    <label>Email Address</label>
+                </div>
+                <div class="form-group">
+                    <input type="password" required placeholder=" ">
+                    <label>Password</label>
+                </div>
+                <button type="submit" class="btn btn-primary full-width">Create Account</button>
+            </form>
+
+            <div style="text-align: center; margin-top: 2rem; color: var(--text-dim);">
+                <span>Or continue with</span>
+            </div>
+
+            <div class="social-auth">
+                <a href="#" class="social-btn"><i class="fab fa-google"></i></a>
+                <a href="#" class="social-btn"><i class="fab fa-apple"></i></a>
+                <a href="#" class="social-btn"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Cursor
+            const cursor = document.querySelector('.cursor');
+            const follower = document.querySelector('.cursor-follower');
+            document.addEventListener('mousemove', (e) => {
+                gsap.to(cursor, { x: e.clientX, y: e.clientY, duration: 0 });
+                gsap.to(follower, { x: e.clientX - 16, y: e.clientY - 16, duration: 0.15 });
+            });
+
+            // Tab Switching Logic
+            const tabs = document.querySelectorAll('.auth-tab');
+            const forms = document.querySelectorAll('.auth-form');
+            const title = document.getElementById('authTitle');
+            const subtitle = document.getElementById('authSubtitle');
+
+            tabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    const target = tab.dataset.tab;
+                    
+                    // Update active tab
+                    tabs.forEach(t => t.classList.remove('active'));
+                    tab.classList.add('active');
+
+                    // Update active form
+                    forms.forEach(f => f.classList.remove('active'));
+                    document.getElementById(target + 'Form').classList.add('active');
+
+                    // Update text
+                    if (target === 'signin') {
+                        title.innerText = 'Welcome Back';
+                        subtitle.innerText = 'Please enter your details to sign in.';
+                    } else {
+                        title.innerText = 'Join the Future';
+                        subtitle.innerText = 'Create your Nova AI account today.';
+                    }
+                });
+            });
+
+            // Entry Animation
+            gsap.from('.auth-container', {
+                y: 50,
+                opacity: 0,
+                duration: 1,
+                ease: 'power3.out'
+            });
+
+            // Sign In Logic
+            document.getElementById('signinForm').addEventListener('submit', (e) => {
+                e.preventDefault();
+                const email = e.target.querySelector('input[type="email"]').value;
+                const btn = e.target.querySelector('button');
+                
+                localStorage.setItem('isLoggedIn', 'true');
+                localStorage.setItem('userEmail', email);
+                
+                // Agar pehle se koi naam saved nahi he, to email se nikal lo
+                if (!localStorage.getItem('userName')) {
+                    const extractedName = email.split('@')[0];
+                    localStorage.setItem('userName', extractedName.charAt(0).toUpperCase() + extractedName.slice(1));
+                }
+
+                btn.innerText = 'Signing in...';
+                setTimeout(() => {
+                    window.location.href = 'profile.html';
+                }, 1500);
+            });
+
+            // Sign Up Logic
+            document.getElementById('signupForm').addEventListener('submit', (e) => {
+                e.preventDefault();
+                const name = e.target.querySelector('input[type="text"]').value;
+                const email = e.target.querySelector('input[type="email"]').value;
+                const btn = e.target.querySelector('button');
+                
+                localStorage.setItem('isLoggedIn', 'true');
+                localStorage.setItem('userName', name);
+                localStorage.setItem('userEmail', email);
+
+                btn.innerText = 'Creating account...';
+                setTimeout(() => {
+                    window.location.href = 'profile.html';
+                }, 1500);
+            });
+        });
+    </script>
+</body>
+</html>
